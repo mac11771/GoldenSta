@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>GoldenStay | Gestão de Hospedaria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="sist.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <aside class="sidebar" id="sidebar">
+      <div class="logo-area">
+        <i class="fas fa-hotel"></i>
+        <span>GoldenStay</span>
+      </div>
+      <nav class="nav-menu">
+        <a href="#" data-page="dashboard" class="nav-item active"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a>
+        <a href="#" data-page="rooms" class="nav-item"><i class="fas fa-bed"></i><span>Quartos</span></a>
+        <a href="#" data-page="bookings" class="nav-item"><i class="fas fa-calendar-check"></i><span>Reservas</span></a>
+        <a href="#" data-page="clients" class="nav-item"><i class="fas fa-users"></i><span>Clientes</span></a>
+        <a href="#" data-page="checkinout" class="nav-item"><i class="fas fa-exchange-alt"></i><span>Check-in/out</span></a>
+        <a href="#" data-page="billing" class="nav-item"><i class="fas fa-file-invoice-dollar"></i><span>Faturamento</span></a>
+        <a href="#" data-page="services" class="nav-item"><i class="fas fa-concierge-bell"></i><span>Serviços</span></a>
+        <a href="#" data-page="staff" class="nav-item"><i class="fas fa-user-tie"></i><span>Funcionários</span></a>
+        <a href="#" data-page="reports" class="nav-item"><i class="fas fa-chart-line"></i><span>Relatórios</span></a>
+        <a href="#" data-page="settings" class="nav-item"><i class="fas fa-cog"></i><span>Configurações</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <button id="darkModeToggle" class="dark-mode-btn"><i class="fas fa-moon"></i> Dark mode</button>
+        <div class="user-badge"><i class="fas fa-user-circle"></i> Admin</div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-bar">
+        <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+        <h2 id="pageTitle">Dashboard</h2>
+        <div class="header-actions">
+          <div class="notification-bell"><i class="fas fa-bell"></i><span class="badge">3</span></div>
+          <div class="date-time" id="liveDateTime"></div>
+        </div>
+      </header>
+
+      <div id="pageContent" class="page-container">
+        <div class="loader-wrapper" id="loaderPlaceholder"><div class="loader"></div></div>
+      </div>
+    </main>
+  </div>
+
+  <div id="genericModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header"><h3 id="modalTitle"></h3><span class="close-modal">&times;</span></div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="sist.js"></script>
+</body>
+</html>
